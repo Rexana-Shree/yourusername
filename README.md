@@ -30,7 +30,5 @@ To become a skilled Data Analyst and work in the IT industry.
 - Python Programming
 
 ## Contact
-- GitHub: [My GitHub Profile](https://github.com/yourusername)
+- GitHub
 
----
-⭐ Learning, exploring and growing one step at a time!
